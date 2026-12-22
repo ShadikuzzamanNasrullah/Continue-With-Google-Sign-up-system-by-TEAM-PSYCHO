@@ -1,0 +1,6 @@
+{
+  "name": "Google Sign-In System",
+  "description": "Working Continue with Google authentication with live account preview and copyable source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
